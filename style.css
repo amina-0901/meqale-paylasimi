@@ -1,0 +1,284 @@
+body{
+margin:0; /* kenar bosluqlarini silir */
+font-family:Arial,sans-serif; /* yazi formasi */
+background:#f5f5f5;
+}
+
+a{
+text-decoration:none; /* link alt xettini silir */
+}
+
+.navbar{
+width:100%; /* tam en verir */
+background:white;
+padding:20px 60px; /* ic bosluq */
+border-bottom:1px solid #e5e7eb; /* alt xett */
+display:flex; /* yan yana duzur */
+justify-content:space-between; /* aralarinda bosluq verir */
+align-items:center; /* ortalayir */
+box-sizing:border-box; /* olculeri duzgun hesablayir */
+}
+
+.logo{
+display:flex; /* yan yana duzur */
+align-items:center; /* ortalayir */
+gap:10px; /* ara boslugu */
+}
+
+.logo i{
+color:#4f46e5;
+font-size:30px; /* icon olcusu */
+}
+
+.logo h2{
+color:#111827;
+font-size:38px; /* yazi olcusu */
+margin:0; /* kenar boslugunu silir */
+}
+
+.menu{
+float:right; /* saga kecirir */
+margin-top:8px; /* yuxaridan bosluq */
+}
+
+.menu a{
+color:#374151;
+font-size:18px;
+padding:14px 22px; /* ic bosluq */
+border-radius:12px; /* kunceleri yumru edir */
+transition:0.3s; /* yumusaq kecid effekti */
+}
+
+.menu a i{
+margin-right:8px; /* iconla yazi arasina bosluq verir */
+}
+
+.menu a:hover{
+background:#f3f4f6;
+}
+
+.active{
+background:#4f46e5;
+color:white !important; /* yazi rengini deyisir */
+}
+
+.active:hover{
+background:#4338ca !important;
+}
+
+.container{
+width:90%; /* en olcusu */
+margin:auto; /* ortalayir */
+}
+
+.title{
+margin-top:50px; /* yuxaridan bosluq */
+margin-bottom:40px; /* asagidan bosluq */
+font-size:50px;
+color:#111827;
+}
+
+.cards{
+text-align:center; /* ortalayir */
+}
+.card{
+width:30%;
+background:white;
+display:inline-block;
+margin:15px;
+border-radius:10px;
+overflow:hidden;
+text-align:left;
+color:black;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+vertical-align:top; /* kartlari eyni seviyeye getirir */
+}
+
+.card img{
+width:100%; /* tam eni tutur */
+height:280px; /* butun sekilleri eyni olcude edir */
+object-fit:cover; /* sekli duzgun yerlesdirir */
+}
+.content{
+padding:20px; /* ic bosluq */
+}
+
+.category{
+background:#eef2ff;
+color:#4f46e5;
+padding:8px 15px;
+border-radius:5px;
+font-size:14px;
+}
+
+.content h2{
+font-size:30px;
+margin-top:20px;
+line-height:1.4; /* setir arasi mesafe */
+}
+
+.content p{
+color:gray;
+line-height:1.8;
+font-size:18px;
+}
+
+.card-icons{
+margin-top:20px;
+color:gray;
+}
+
+.card-icons span{
+margin-right:20px; /* icon arasi bosluq */
+}
+
+.footer{
+margin-top:50px;
+background:white;
+text-align:center;
+padding:30px;
+border-top:1px solid #ddd;
+}
+
+.article{
+width:60%;
+margin:auto;
+margin-top:40px;
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.article-img{
+width:100%;
+height:300px;
+object-fit:cover;
+}
+
+.article-content{
+padding:30px;
+}
+
+.top{
+margin-bottom:25px;
+}
+
+.time{
+margin-left:15px;
+color:gray;
+}
+
+.article-title{
+font-size:38px;
+line-height:1.4;
+}
+
+.author-box{
+width:100%;
+overflow:hidden;
+margin-top:30px;
+margin-bottom:30px;
+}
+
+.author-left{
+float:left;
+}
+
+.author-icon{
+width:55px;
+height:55px;
+background:#4f46e5;
+border-radius:50%;
+color:white;
+text-align:center; /* ortalayir */
+line-height:55px; /* ortalayir */
+float:left;
+margin-right:15px;
+font-size:24px;
+}
+
+.author-info{
+float:left;
+}
+
+.author-info h3{
+margin:0;
+}
+
+.author-info p{
+margin-top:5px;
+color:gray;
+}
+
+.article-icons{
+float:right;
+margin-top:15px;
+color:gray;
+}
+
+.article-icons span{
+margin-left:20px;
+font-size:20px;
+}
+
+.text{
+margin-top:35px;
+}
+
+.text p{
+font-size:18px;
+line-height:1.8;
+color:#374151;
+}
+
+.share{
+margin-top:40px;
+background:#f5f5f5;
+padding:25px;
+border-radius:10px;
+}
+
+.share h2{
+margin-bottom:25px;
+}
+
+.share a{
+color:white;
+padding:12px 20px;
+border-radius:10px;
+margin-right:10px;
+display:inline-block; /* yan yana duzur */
+}
+
+.facebook{
+background:#1877f2;
+}
+
+.twitter{
+background:#1da1f2;
+}
+
+.linkedin{
+background:#0a66c2;
+}
+
+.whatsapp{
+background:#25d366;
+}
+
+.copy{
+background:#374151;
+}
+
+.back-top{
+width:90%; /* en verir */
+margin:25px auto; /* bosluq verir */
+}
+
+.back-top a{
+text-decoration:none; /* xetti silir */
+font-size:22px; /* yazi boyudur */
+font-weight:bold; /* qalin edir */
+color:#4f46e5; /* reng verir */
+}
